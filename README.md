@@ -16,5 +16,4 @@ and developing a security policy.
 - Module 8: Portfolio Reflection
 - Coding assignments
 
-[Recorded Presentation](https://youtu.be/MpvFnv6YXMg)# CS-405
-Secure coding projects CS 405 
+[Recorded Presentation](https://youtu.be/MpvFnv6YXMg)
